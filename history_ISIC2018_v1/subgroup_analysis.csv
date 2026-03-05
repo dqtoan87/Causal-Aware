@@ -1,0 +1,35 @@
+Model,Type,Subgroup,N,Accuracy
+Image-Only,Sex,male,1086,0.9300184162062615
+Image-Only,Sex,female,904,0.959070796460177
+Image-Only,Sex,unknown,13,1.0
+Image-Only,Localization,abdomen,214,0.9906542056074766
+Image-Only,Localization,back,427,0.9391100702576113
+Image-Only,Localization,chest,86,0.8953488372093024
+Image-Only,Localization,ear,10,1.0
+Image-Only,Localization,face,141,0.8723404255319149
+Image-Only,Localization,foot,48,0.9166666666666666
+Image-Only,Localization,genital,7,1.0
+Image-Only,Localization,hand,18,0.8888888888888888
+Image-Only,Localization,lower extremity,446,0.9484304932735426
+Image-Only,Localization,neck,32,0.9375
+Image-Only,Localization,scalp,23,0.9130434782608695
+Image-Only,Localization,trunk,268,0.9776119402985075
+Image-Only,Localization,unknown,47,0.8936170212765957
+Image-Only,Localization,upper extremity,235,0.9404255319148936
+Causal-Factorized,Sex,male,1086,0.9244935543278084
+Causal-Factorized,Sex,female,904,0.9502212389380531
+Causal-Factorized,Sex,unknown,13,1.0
+Causal-Factorized,Localization,abdomen,214,0.985981308411215
+Causal-Factorized,Localization,back,427,0.9437939110070258
+Causal-Factorized,Localization,chest,86,0.8488372093023255
+Causal-Factorized,Localization,ear,10,0.8
+Causal-Factorized,Localization,face,141,0.8794326241134752
+Causal-Factorized,Localization,foot,48,0.9583333333333334
+Causal-Factorized,Localization,genital,7,1.0
+Causal-Factorized,Localization,hand,18,0.9444444444444444
+Causal-Factorized,Localization,lower extremity,446,0.9170403587443946
+Causal-Factorized,Localization,neck,32,0.875
+Causal-Factorized,Localization,scalp,23,0.9565217391304348
+Causal-Factorized,Localization,trunk,268,0.9813432835820896
+Causal-Factorized,Localization,unknown,47,0.9148936170212766
+Causal-Factorized,Localization,upper extremity,235,0.9404255319148936
